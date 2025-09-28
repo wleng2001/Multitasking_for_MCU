@@ -1,0 +1,11 @@
+name=Multitasking_for_MCU
+version=1.0.0
+author=Kamil Grodzki <kamilgrodzki5@gmail.com>
+maintainer=Kamil Grodzki <kamilgrodzki5@gmail.com>
+sentence=It's library, which allows to run in simply way many task, which time is important.
+paragraph=More on the github webpage
+category=Data Storage
+url=https://github.com/wleng2001/Multitasking_for_MCU
+architectures= *
+includes=Multitasking.h
+depends=arduino
