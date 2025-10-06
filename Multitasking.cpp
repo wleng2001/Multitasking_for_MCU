@@ -30,6 +30,7 @@ bool Multitasking::setProcessStatus(bool enabled, void (*function)()){
   auto p = this->processes.find(function);
   if(p!=this->processes.end()){
     p->second.enabled = enabled;
+    p->second.lastRun = this->timeMeasureFunc();
     return true;
   }
   return false;
